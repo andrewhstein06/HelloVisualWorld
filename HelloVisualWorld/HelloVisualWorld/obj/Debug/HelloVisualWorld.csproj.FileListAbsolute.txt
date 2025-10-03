@@ -1,0 +1,11 @@
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\bin\Debug\HelloVisualWorld.exe.config
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\bin\Debug\HelloVisualWorld.exe
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\bin\Debug\HelloVisualWorld.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\obj\Debug\HelloVisualWorld.csproj.AssemblyReference.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\obj\Debug\HelloVisualWorld.csproj.SuggestedBindingRedirects.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\obj\Debug\HelloVisualWorld.HelloForm.resources
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\obj\Debug\HelloVisualWorld.Properties.Resources.resources
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\obj\Debug\HelloVisualWorld.csproj.GenerateResource.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\obj\Debug\HelloVisualWorld.csproj.CoreCompileInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\obj\Debug\HelloVisualWorld.exe
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\HelloVisualWorld\HelloVisualWorld\obj\Debug\HelloVisualWorld.pdb
